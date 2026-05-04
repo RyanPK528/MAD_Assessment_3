@@ -1,0 +1,303 @@
+{
+  "common": {
+    "back": "Back",
+    "next": "Next",
+    "cancel": "Cancel",
+    "add": "Add",
+    "edit": "Edit",
+    "save": "Save",
+    "remove": "Remove",
+    "all": "All",
+    "noActivitiesFound": "No activities found for this category",
+    "noSubmissionsYet": "No submissions yet. Start an activity to get going!",
+    "noActiveAttempt": "No active attempt"
+  },
+  "navigation": {
+    "home": "Home",
+    "activities": "Activities",
+    "leaderboard": "Leaderboard",
+    "profile": "Profile",
+    "settings": "Settings",
+    "dashboard": "Dashboard",
+    "teamProfile": "Team Profile"
+  },
+  "difficulty": {
+    "easy": "Easy",
+    "medium": "Medium",
+    "hard": "Hard"
+  },
+  "activityCategories": {
+    "engineering": "Engineering",
+    "health": "Health",
+    "physics": "Physics",
+    "biology": "Biology"
+  },
+  "activityData": {
+    "parachuteDrop": {
+      "name": "Parachute Drop",
+      "description": "Design and test parachutes to understand drag, air resistance, and terminal velocity.",
+      "materials": ["Plastic bags", "String", "Weights", "Video camera"],
+      "instructions": [
+        "Design a parachute using the provided materials",
+        "Attach weights to simulate a payload",
+        "Drop from a measured height",
+        "Record the descent with video",
+        "Measure the time taken to reach the ground",
+        "Calculate and submit results"
+      ]
+    },
+    "soundPollutionHunter": {
+      "name": "Sound Pollution Hunter",
+      "description": "Measure and analyze noise levels in different environments.",
+      "materials": ["Smartphone with sound meter app", "Location markers", "Recording device"],
+      "instructions": [
+        "Choose different locations to measure",
+        "Use the sound meter app to measure decibels",
+        "Record GPS coordinates of each location",
+        "Compare noise levels",
+        "Document findings with video",
+        "Submit analysis and recommendations"
+      ]
+    },
+    "handFanChallenge": {
+      "name": "Hand Fan Challenge",
+      "description": "Create a hand fan design and test its efficiency in air circulation.",
+      "materials": ["Paper", "Stick", "Tape", "Stopwatch", "Video camera"],
+      "instructions": [
+        "Design a hand fan using provided materials",
+        "Set up a test environment with dust particles",
+        "Record the fan in action with video",
+        "Measure air circulation efficiency",
+        "Test different designs if time permits",
+        "Submit results and design specifications"
+      ]
+    },
+    "earthquakeStructure": {
+      "name": "Earthquake Structure",
+      "description": "Build and test earthquake-resistant structures.",
+      "materials": ["Blocks", "Straws", "Tape", "Weights", "Shaking platform"],
+      "instructions": [
+        "Design an earthquake-resistant structure",
+        "Build the structure with provided materials",
+        "Place structure on simulated earthquake platform",
+        "Record the test with video",
+        "Measure damage and stability",
+        "Analyze and submit findings"
+      ]
+    },
+    "stretchLab": {
+      "name": "Stretch Lab",
+      "description": "Measure body flexibility and muscle elasticity.",
+      "materials": ["Measuring tape", "Meter stick", "Video camera", "Exercise mat"],
+      "instructions": [
+        "Perform standard stretching exercises",
+        "Measure flexibility using sit-and-reach test",
+        "Record all measurements with video",
+        "Compare before and after data",
+        "Document muscle groups tested",
+        "Submit comprehensive analysis"
+      ]
+    }
+  },
+  "splash": {
+    "title": "STEMM Lab",
+    "subtitle": "Transform Real-World Activities Into Engaging Learning Experiences"
+  },
+  "teamSetup": {
+    "welcomeTitle": "Welcome to STEMM Lab",
+    "welcomeSubtitle": "Set up your team to get started",
+    "teamNameLabel": "Team Name *",
+    "teamNamePlaceholder": "Enter your team name",
+    "gradeLevelLabel": "Grade / Year Level",
+    "gradeLevelPlaceholder": "e.g., Grade 9, Year 10",
+    "membersLabel": "Add Team Members *",
+    "membersDescription": "Add at least one team member",
+    "memberNamePlaceholder": "Member first name",
+    "addButton": "Add",
+    "removeButton": "Remove",
+    "reviewButton": "Review",
+    "nextButton": "Next",
+    "backButton": "Back",
+    "createTeamButton": "Create Team",
+    "teamInfoTitle": "Team Information",
+    "teamName": "Team Name",
+    "gradeLevel": "Grade / Year Level",
+    "discriminator": "Team Discriminator",
+    "shareCode": "Share this code with other team members to join",
+    "teamMembersTitle": "Team Members",
+    "statisticsTitle": "Statistics",
+    "totalScore": "Total Score"
+  },
+  "home": {
+    "welcomeBack": "Welcome back,",
+    "totalScore": "Total Score",
+    "completed": "Completed",
+    "members": "Members",
+    "quickStart": "Quick Start",
+    "viewAllActivities": "📝 View All Activities",
+    "viewLeaderboard": "📊 View Leaderboard",
+    "recentSubmissions": "Recent Submissions",
+    "score": "Score",
+    "attempt": "Attempt",
+    "noSubmissionsYet": "No submissions yet. Start an activity to get going!",
+    "leaderboardPreview": "Leaderboard Preview",
+    "topTeams": "Top teams by average score",
+    "submitAnActivity": "Submit an activity to appear on the leaderboard"
+  },
+  "activities": {
+    "comingSoonTitle": "🚧 Activities Coming Soon",
+    "comingSoonDescription": "We’re developing interactive STEMM activities. Tap any activity to see the preview page.",
+    "filterByCategory": "Filter by Category",
+    "previewActivity": "🚧 Preview Activity",
+    "noActivitiesFound": "No activities found for this category",
+    "durationLabel": "Duration",
+    "maxAttempts": "Max {{count}} attempts"
+  },
+  "activityOverview": {
+    "duration": "Duration",
+    "attemptsLeft": "Attempts Left",
+    "bestScore": "Best Score",
+    "requiredMaterials": "Required Materials",
+    "instructions": "Instructions",
+    "previousAttempts": "Previous Attempts",
+    "previewActivity": "🚧 Preview Activity (Coming Soon)",
+    "back": "Back",
+    "activityNotFound": "Activity not found"
+  },
+  "activityPlaceholder": {
+    "title": "Activities Coming Soon",
+    "subtitle": "STEMM Lab Activities Are Under Development",
+    "description": "We’re working hard to create engaging, interactive STEMM activities that will transform real-world physical tasks into gamified learning experiences.\n\nCheck back soon for exciting physics, chemistry, biology, engineering, medicine, and computer science challenges!",
+    "backToDashboard": "🏠 Back to Dashboard",
+    "viewAllActivities": "📋 View All Activities"
+  },
+  "settings": {
+    "generalSettings": "General Settings",
+    "gpsLabel": "GPS Tracking",
+    "gpsDescription": "Use location data to better personalize lab activities.",
+    "soundAlertsLabel": "Sound Alerts",
+    "soundAlertsDescription": "Enable audio feedback for timers and results.",
+    "languageLabel": "Language",
+    "languageDescription": "Choose your preferred language for the app.",
+    "languageEnglish": "English",
+    "languageBahasa": "Bahasa Indonesia",
+    "languageSpanish": "Español",
+    "languageFrench": "Français",
+    "languageMandarin": "普通话",
+    "aboutTitle": "About STEMM Lab",
+    "whatIsTitle": "What is STEMM Lab?",
+    "whatIsDescription": "A safe learning playground for teams to explore science and engineering through guided activities.",
+    "dataManagementTitle": "Data Management",
+    "dangerZoneTitle": "Danger Zone",
+    "dangerZoneDescription": "Resetting team data will remove progress and team membership from this device.",
+    "resetTeamDataButton": "Reset Team Data",
+    "appInfoTitle": "App Info",
+    "versionLabel": "Version",
+    "copyright": "© 2026 STEMM Lab"
+  },
+  "activityRunning": {
+    "timeRemaining": "Time Remaining",
+    "instructionsReminder": "Instructions Reminder",
+    "recordVideoTitle": "📹 Record Video",
+    "startRecording": "Start Recording",
+    "videoRecorded": "✓ Video Recorded",
+    "videoReady": "Video ready to be uploaded",
+    "sensorReadings": "📊 Sensor Readings",
+    "temperature": "Temperature",
+    "humidity": "Humidity",
+    "pressure": "Pressure",
+    "fillInResults": "📝 Fill in Results",
+    "enter": "Enter",
+    "finishAttempt": "Finish Attempt",
+    "noActiveAttempt": "No active attempt",
+    "recordVideoButton": "Start Recording"
+  },
+  "activityResults": {
+    "attemptComplete": "Attempt Complete! 🎉",
+    "scoreOutOf": "/ 100",
+    "personalBest": "✓ Personal Best!",
+    "improvedBy": "Improved by {{points}} points!",
+    "comparisonTitle": "Comparison with Previous Attempts",
+    "currentScore": "Current Score",
+    "previousBest": "Previous Best",
+    "averageScore": "Average Score",
+    "attemptDetails": "Attempt Details",
+    "attemptNumber": "Attempt Number",
+    "duration": "Duration",
+    "qualityRating": "Quality Rating",
+    "timeBonus": "Time Bonus",
+    "scoreBreakdown": "Score Breakdown",
+    "baseScore": "Base Score",
+    "finalScore": "Final Score",
+    "writeReflectionButton": "✍️ Write Reflection",
+    "backToActivity": "← Back to Activity",
+    "noPreviousBest": "N/A"
+  },
+  "reflectionFeedback": {
+    "title": "Reflection & Feedback",
+    "subtitle": "Share your experience and rate the activity",
+    "yourReflection": "Your Reflection",
+    "reflectionLabel": "What did you learn from this activity? *",
+    "reflectionPlaceholder": "Share your thoughts, observations, and insights...",
+    "rateThisActivity": "Rate This Activity",
+    "ratingLabel": "How would you rate this activity?",
+    "selectRating": "Select a rating",
+    "selectedRating": "{{rating}} out of 5 stars",
+    "reflectionQuestions": "Reflection Questions",
+    "question1": {
+      "title": "1. What was the most challenging part?",
+      "description": "Identifying challenges helps you overcome them in future attempts."
+    },
+    "question2": {
+      "title": "2. How would you improve this activity?",
+      "description": "Your feedback helps us create better learning experiences."
+    },
+    "question3": {
+      "title": "3. What real-world connection did you discover?",
+      "description": "Link your learning to applications in the real world."
+    },
+    "tipsTitle": "Tips for Better Feedback",
+    "tip1": {
+      "label": "💡 Be Specific",
+      "text": "Mention specific techniques or observations you made"
+    },
+    "tip2": {
+      "label": "📊 Include Data",
+      "text": "Reference measurements and sensor readings from your attempt"
+    },
+    "tip3": {
+      "label": "🔄 Show Growth",
+      "text": "Compare this attempt to your previous attempts"
+    },
+    "submitButton": "Submit Feedback",
+    "submitting": "Submitting...",
+    "missingFields": "Please fill in all required fields",
+    "submissionSuccess": "✓ Submission successful!"
+  },
+  "leaderboard": {
+    "yourTeamRank": "Your Team’s Rank",
+    "avgScore": "Avg Score",
+    "bestScore": "Best Score",
+    "attempts": "Attempts",
+    "globalLeaderboard": "Global Leaderboard",
+    "noSubmissions": "No submissions yet. Start an activity to appear on the leaderboard!",
+    "averageScoreLabel": "avg score"
+  },
+  "profile": {
+    "teamInformation": "Team Information",
+    "teamName": "Team Name",
+    "gradeLevel": "Grade / Year Level",
+    "teamDiscriminator": "Team Discriminator",
+    "shareCode": "Share this code with other team members to join",
+    "teamMembers": "Team Members",
+    "memberNamePlaceholder": "Member first name",
+    "add": "Add",
+    "remove": "Remove",
+    "edit": "Edit",
+    "save": "Save",
+    "cancel": "Cancel",
+    "statistics": "Statistics",
+    "totalScore": "Total Score",
+    "members": "Members"
+  }
+}

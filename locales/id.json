@@ -1,0 +1,304 @@
+{
+  "common": {
+    "back": "Kembali",
+    "next": "Lanjut",
+    "cancel": "Batal",
+    "add": "Tambah",
+    "edit": "Ubah",
+    "save": "Simpan",
+    "remove": "Hapus",
+    "all": "Semua",
+    "noActivitiesFound": "Tidak ada aktivitas untuk kategori ini",
+    "noSubmissionsYet": "Belum ada pengiriman. Mulai aktivitas untuk memulai!",
+    "noActiveAttempt": "Tidak ada percobaan aktif"
+  },
+  "navigation": {
+    "home": "Beranda",
+    "activities": "Aktivitas",
+    "leaderboard": "Papan Peringkat",
+    "profile": "Profil",
+    "settings": "Pengaturan",
+    "dashboard": "Dasbor",
+    "teamProfile": "Profil Tim"
+  },
+  "difficulty": {
+    "easy": "Mudah",
+    "medium": "Sedang",
+    "hard": "Sulit"
+  },
+  "activityCategories": {
+    "engineering": "Teknik",
+    "health": "Kesehatan",
+    "physics": "Fisika",
+    "biology": "Biologi"
+  },
+  "activityData": {
+    "parachuteDrop": {
+      "name": "Jatuh Parasut",
+      "description": "Rancang dan uji parasut untuk memahami gaya hambat, resistansi udara, dan kecepatan terminal.",
+      "materials": ["Kantong plastik", "Tali", "Beban", "Kamera video"],
+      "instructions": [
+        "Rancang parasut menggunakan bahan yang disediakan",
+        "Pasang beban untuk mensimulasikan muatan",
+        "Jatuhkan dari ketinggian yang telah diukur",
+        "Rekam proses jatuh dengan video",
+        "Ukur waktu yang dibutuhkan untuk mencapai tanah",
+        "Hitung dan kirimkan hasil"
+      ]
+    },
+    "soundPollutionHunter": {
+      "name": "Pemburu Polusi Suara",
+      "description": "Ukur dan analisis tingkat kebisingan di berbagai lingkungan.",
+      "materials": ["Ponsel dengan aplikasi pengukur suara", "Penanda lokasi", "Perangkat perekam"],
+      "instructions": [
+        "Pilih berbagai lokasi untuk diukur",
+        "Gunakan aplikasi pengukur suara untuk mengukur desibel",
+        "Catat koordinat GPS setiap lokasi",
+        "Bandingkan tingkat kebisingan",
+        "Dokumentasikan temuan dengan video",
+        "Kirimkan analisis dan rekomendasi"
+      ]
+    },
+    "handFanChallenge": {
+      "name": "Tantangan Kipas Tangan",
+      "description": "Buat desain kipas tangan dan uji efisiensinya dalam sirkulasi udara.",
+      "materials": ["Kertas", "Tongkat", "Pita perekat", "Stopwatch", "Kamera video"],
+      "instructions": [
+        "Rancang kipas tangan menggunakan bahan yang disediakan",
+        "Siapkan lingkungan uji dengan partikel debu",
+        "Rekam kipas saat digunakan dengan video",
+        "Ukur efisiensi sirkulasi udara",
+        "Uji berbagai desain jika waktu memungkinkan",
+        "Kirimkan hasil dan spesifikasi desain"
+      ]
+    },
+    "earthquakeStructure": {
+      "name": "Struktur Tahan Gempa",
+      "description": "Bangun dan uji struktur yang tahan terhadap gempa.",
+      "materials": ["Balok", "Sedotan", "Pita perekat", "Beban", "Platform getar"],
+      "instructions": [
+        "Rancang struktur tahan gempa",
+        "Bangun struktur menggunakan bahan yang disediakan",
+        "Tempatkan struktur pada platform simulasi gempa",
+        "Rekam pengujian dengan video",
+        "Ukur kerusakan dan stabilitas",
+        "Analisis dan kirimkan hasil"
+      ]
+    },
+    "stretchLab": {
+      "name": "Lab Peregangan",
+      "description": "Ukur fleksibilitas tubuh dan elastisitas otot.",
+      "materials": ["Pita ukur", "Penggaris meter", "Kamera video", "Matras olahraga"],
+      "instructions": [
+        "Lakukan latihan peregangan standar",
+        "Ukur fleksibilitas menggunakan tes sit-and-reach",
+        "Rekam semua pengukuran dengan video",
+        "Bandingkan data sebelum dan sesudah",
+        "Dokumentasikan kelompok otot yang diuji",
+        "Kirimkan analisis komprehensif"
+      ]
+    }
+  },
+  "splash": {
+    "title": "STEMM Lab",
+    "subtitle": "Ubah Aktivitas Dunia Nyata Menjadi Pengalaman Belajar yang Menarik"
+  },
+  "teamSetup": {
+    "welcomeTitle": "Selamat datang di STEMM Lab",
+    "welcomeSubtitle": "Siapkan tim Anda untuk memulai",
+    "teamNameLabel": "Nama Tim *",
+    "teamNamePlaceholder": "Masukkan nama tim Anda",
+    "gradeLevelLabel": "Kelas / Tingkat",
+    "gradeLevelPlaceholder": "misalnya, Kelas 9, Tahun 10",
+    "membersLabel": "Tambah Anggota Tim *",
+    "membersDescription": "Tambahkan setidaknya satu anggota tim",
+    "memberNamePlaceholder": "Nama depan anggota",
+    "addButton": "Tambah",
+    "removeButton": "Hapus",
+    "reviewButton": "Tinjau",
+    "nextButton": "Lanjut",
+    "backButton": "Kembali",
+    "createTeamButton": "Buat Tim",
+    "teamInfoTitle": "Informasi Tim",
+    "teamName": "Nama Tim",
+    "gradeLevel": "Kelas / Tingkat",
+    "discriminator": "Discriminator Tim",
+    "shareCode": "Bagikan kode ini dengan anggota tim lain untuk bergabung",
+    "teamMembersTitle": "Anggota Tim",
+    "statisticsTitle": "Statistik",
+    "totalScore": "Total Skor"
+  },
+  "home": {
+    "welcomeBack": "Selamat datang kembali,",
+    "totalScore": "Total Skor",
+    "completed": "Selesai",
+    "members": "Anggota",
+    "quickStart": "Mulai Cepat",
+    "viewAllActivities": "📝 Lihat Semua Aktivitas",
+    "viewLeaderboard": "📊 Lihat Papan Peringkat",
+    "recentSubmissions": "Pengiriman Terbaru",
+    "score": "Skor",
+    "attempt": "Percobaan",
+    "noSubmissionsYet": "Belum ada pengiriman. Mulai aktivitas untuk memulai!",
+    "leaderboardPreview": "Pratinjau Papan Peringkat",
+    "topTeams": "Tim teratas berdasarkan skor rata-rata",
+    "submitAnActivity": "Kirim aktivitas untuk muncul di papan peringkat"
+  },
+  "activities": {
+    "comingSoonTitle": "🚧 Aktivitas Segera Hadir",
+    "comingSoonDescription": "Kami sedang mengembangkan aktivitas STEMM interaktif. Ketuk aktivitas apa pun untuk melihat halaman pratinjau.",
+    "filterByCategory": "Filter berdasarkan Kategori",
+    "previewActivity": "🚧 Pratinjau Aktivitas",
+    "noActivitiesFound": "Tidak ada aktivitas untuk kategori ini",
+    "durationLabel": "Durasi",
+    "maxAttempts": "Maks {{count}} percobaan"
+  },
+  "activityOverview": {
+    "duration": "Durasi",
+    "attemptsLeft": "Sisa Percobaan",
+    "bestScore": "Skor Terbaik",
+    "requiredMaterials": "Bahan yang Diperlukan",
+    "instructions": "Instruksi",
+    "previousAttempts": "Percobaan Sebelumnya",
+    "previewActivity": "🚧 Pratinjau Aktivitas (Segera Hadir)",
+    "back": "Kembali",
+    "activityNotFound": "Aktivitas tidak ditemukan"
+  },
+  "activityPlaceholder": {
+    "title": "Aktivitas Segera Hadir",
+    "subtitle": "Aktivitas STEMM Lab Sedang Dikembangkan",
+    "description": "Kami sedang bekerja keras untuk membuat aktivitas STEMM yang menarik dan interaktif yang akan mengubah tugas fisik dunia nyata menjadi pengalaman belajar yang tergamifikasi.\n\nKembali lagi nanti untuk tantangan seru di bidang fisika, kimia, biologi, teknik, kedokteran, dan ilmu komputer!",
+    "backToDashboard": "🏠 Kembali ke Dasbor",
+    "viewAllActivities": "📋 Lihat Semua Aktivitas"
+  },
+  "settings": {
+    "generalSettings": "Pengaturan Umum",
+    "gpsLabel": "Pelacakan GPS",
+    "gpsDescription": "Gunakan data lokasi untuk mempersonalisasi aktivitas lab dengan lebih baik.",
+    "soundAlertsLabel": "Peringatan Suara",
+    "soundAlertsDescription": "Aktifkan umpan balik audio untuk timer dan hasil.",
+    "languageLabel": "Bahasa",
+    "languageDescription": "Pilih bahasa yang Anda inginkan untuk aplikasi.",
+    "languageEnglish": "Inggris",
+    "languageBahasa": "Bahasa Indonesia",
+    "languageSpanish": "Spanyol",
+    "languageFrench": "Prancis",
+    "languageMandarin": "Mandarin",
+    "aboutTitle": "Tentang STEMM Lab",
+    "whatIsTitle": "Apa itu STEMM Lab?",
+    "whatIsDescription": "Tempat belajar yang aman bagi tim untuk mengeksplorasi sains dan teknik melalui aktivitas terpandu.",
+    "dataManagementTitle": "Manajemen Data",
+    "dangerZoneTitle": "Zona Berbahaya",
+    "dangerZoneDescription": "Mengatur ulang data tim akan menghapus progres dan keanggotaan tim dari perangkat ini.",
+    "resetTeamDataButton": "Atur Ulang Data Tim",
+    "appInfoTitle": "Informasi Aplikasi",
+    "versionLabel": "Versi",
+    "copyright": "© 2026 STEMM Lab"
+  },
+  "activityRunning": {
+    "timeRemaining": "Sisa Waktu",
+    "instructionsReminder": "Pengingat Instruksi",
+    "recordVideoTitle": "📹 Rekam Video",
+    "startRecording": "Mulai Merekam",
+    "videoRecorded": "✓ Video Terekam",
+    "videoReady": "Video siap untuk diunggah",
+    "sensorReadings": "📊 Pembacaan Sensor",
+    "temperature": "Suhu",
+    "humidity": "Kelembapan",
+    "pressure": "Tekanan",
+    "fillInResults": "📝 Isi Hasil",
+    "enter": "Masukkan",
+    "finishAttempt": "Selesaikan Percobaan",
+    "noActiveAttempt": "Tidak ada percobaan aktif",
+    "recordVideoButton": "Mulai Merekam"
+  },
+  "activityResults": {
+    "attemptComplete": "Percobaan Selesai! 🎉",
+    "scoreOutOf": "/ 100",
+    "personalBest": "✓ Rekor Pribadi!",
+    "improvedBy": "Meningkat sebesar {{points}} poin!",
+    "comparisonTitle": "Perbandingan dengan Percobaan Sebelumnya",
+    "currentScore": "Skor Saat Ini",
+    "previousBest": "Terbaik Sebelumnya",
+    "averageScore": "Skor Rata-rata",
+    "attemptDetails": "Detail Percobaan",
+    "attemptNumber": "Nomor Percobaan",
+    "duration": "Durasi",
+    "qualityRating": "Penilaian Kualitas",
+    "timeBonus": "Bonus Waktu",
+    "scoreBreakdown": "Rincian Skor",
+    "baseScore": "Skor Dasar",
+    "finalScore": "Skor Akhir",
+    "writeReflectionButton": "✍️ Tulis Refleksi",
+    "backToActivity": "← Kembali ke Aktivitas",
+    "noPreviousBest": "N/A"
+  },
+  "reflectionFeedback": {
+    "title": "Refleksi & Umpan Balik",
+    "subtitle": "Bagikan pengalaman Anda dan beri penilaian aktivitas",
+    "yourReflection": "Refleksi Anda",
+    "reflectionLabel": "Apa yang Anda pelajari dari aktivitas ini? *",
+    "reflectionPlaceholder": "Bagikan pemikiran, pengamatan, dan wawasan Anda...",
+    "rateThisActivity": "Beri Penilaian Aktivitas Ini",
+    "ratingLabel": "Bagaimana Anda menilai aktivitas ini?",
+    "selectRating": "Pilih penilaian",
+    "selectedRating": "{{rating}} dari 5 bintang",
+    "reflectionQuestions": {
+      "question1": {
+        "title": "1. Apa bagian yang paling menantang?",
+        "description": "Mengidentifikasi tantangan membantu Anda mengatasinya di percobaan berikutnya."
+      },
+      "question2": {
+        "title": "2. Bagaimana Anda akan meningkatkan aktivitas ini?",
+        "description": "Umpan balik Anda membantu kami menciptakan pengalaman belajar yang lebih baik."
+      },
+      "question3": {
+        "title": "3. Kaitan dunia nyata apa yang Anda temukan?",
+        "description": "Hubungkan pembelajaran Anda dengan penerapan di dunia nyata."
+      }
+    },
+    "tipsTitle": "Tips untuk Umpan Balik yang Lebih Baik",
+    "tip1": {
+      "label": "💡 Jadilah Spesifik",
+      "text": "Sebutkan teknik atau pengamatan spesifik yang Anda lakukan"
+    },
+    "tip2": {
+      "label": "📊 Sertakan Data",
+      "text": "Rujuk pengukuran dan pembacaan sensor dari percobaan Anda"
+    },
+    "tip3": {
+      "label": "🔄 Tunjukkan Perkembangan",
+      "text": "Bandingkan percobaan ini dengan percobaan sebelumnya"
+    },
+    "submitButton": "Kirim Umpan Balik",
+    "submitting": "Mengirim...",
+    "missingFields": "Harap isi semua kolom yang wajib",
+    "submissionSuccess": "✓ Pengiriman berhasil!"
+  },
+  "leaderboard": {
+    "yourTeamRank": "Peringkat Tim Anda",
+    "avgScore": "Skor Rata-rata",
+    "bestScore": "Skor Terbaik",
+    "attempts": "Percobaan",
+    "globalLeaderboard": "Papan Peringkat Global",
+    "noSubmissions": "Belum ada pengiriman. Mulai aktivitas untuk muncul di papan peringkat!",
+    "averageScoreLabel": "skor rata-rata"
+  },
+  "profile": {
+    "teamInformation": "Informasi Tim",
+    "teamName": "Nama Tim",
+    "gradeLevel": "Kelas / Tingkat",
+    "teamDiscriminator": "Discriminator Tim",
+    "shareCode": "Bagikan kode ini dengan anggota tim lain untuk bergabung",
+    "teamMembers": "Anggota Tim",
+    "memberNamePlaceholder": "Nama depan anggota",
+    "add": "Tambah",
+    "remove": "Hapus",
+    "edit": "Ubah",
+    "save": "Simpan",
+    "cancel": "Batal",
+    "statistics": "Statistik",
+    "totalScore": "Total Skor",
+    "members": "Anggota"
+  }
+}

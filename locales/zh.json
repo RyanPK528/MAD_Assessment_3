@@ -1,0 +1,303 @@
+{
+  "common": {
+    "back": "返回",
+    "next": "下一步",
+    "cancel": "取消",
+    "add": "添加",
+    "edit": "编辑",
+    "save": "保存",
+    "remove": "移除",
+    "all": "全部",
+    "noActivitiesFound": "该类别未找到任何活动",
+    "noSubmissionsYet": "暂无提交。开始一个活动以开始吧！",
+    "noActiveAttempt": "当前没有进行中的尝试"
+  },
+  "navigation": {
+    "home": "首页",
+    "activities": "活动",
+    "leaderboard": "排行榜",
+    "profile": "个人资料",
+    "settings": "设置",
+    "dashboard": "仪表板",
+    "teamProfile": "团队资料"
+  },
+  "difficulty": {
+    "easy": "简单",
+    "medium": "中等",
+    "hard": "困难"
+  },
+  "activityCategories": {
+    "engineering": "工程",
+    "health": "健康",
+    "physics": "物理",
+    "biology": "生物"
+  },
+  "activityData": {
+    "parachuteDrop": {
+      "name": "降落伞投放",
+      "description": "设计并测试降落伞，以了解阻力、空气阻力和终端速度。",
+      "materials": ["塑料袋", "绳子", "重物", "摄像机"],
+      "instructions": [
+        "使用提供的材料设计一个降落伞",
+        "附加重物以模拟载荷",
+        "从已测量的高度投放",
+        "用视频记录下降过程",
+        "测量到达地面的时间",
+        "计算并提交结果"
+      ]
+    },
+    "soundPollutionHunter": {
+      "name": "噪音污染探测者",
+      "description": "测量并分析不同环境中的噪音水平。",
+      "materials": ["带有分贝测量应用的智能手机", "位置标记", "录音设备"],
+      "instructions": [
+        "选择不同的位置进行测量",
+        "使用分贝测量应用测量声音强度",
+        "记录每个位置的GPS坐标",
+        "比较噪音水平",
+        "用视频记录发现",
+        "提交分析和建议"
+      ]
+    },
+    "handFanChallenge": {
+      "name": "手持扇挑战",
+      "description": "设计手持扇并测试其空气流通效率。",
+      "materials": ["纸张", "木棒", "胶带", "秒表", "摄像机"],
+      "instructions": [
+        "使用提供的材料设计手持扇",
+        "设置包含尘埃颗粒的测试环境",
+        "用视频记录扇子的运行过程",
+        "测量空气流通效率",
+        "如果时间允许，测试不同设计",
+        "提交结果和设计说明"
+      ]
+    },
+    "earthquakeStructure": {
+      "name": "抗震结构",
+      "description": "构建并测试抗震结构。",
+      "materials": ["积木", "吸管", "胶带", "重物", "震动平台"],
+      "instructions": [
+        "设计抗震结构",
+        "使用提供的材料建造结构",
+        "将结构放置在模拟地震的平台上",
+        "用视频记录测试过程",
+        "测量损坏情况和稳定性",
+        "分析并提交结果"
+      ]
+    },
+    "stretchLab": {
+      "name": "拉伸实验室",
+      "description": "测量身体柔韧性和肌肉弹性。",
+      "materials": ["卷尺", "米尺", "摄像机", "运动垫"],
+      "instructions": [
+        "进行标准拉伸运动",
+        "使用坐位体前屈测试测量柔韧性",
+        "用视频记录所有测量数据",
+        "比较前后数据",
+        "记录测试的肌肉群",
+        "提交综合分析"
+      ]
+    }
+  },
+  "splash": {
+    "title": "STEMM Lab",
+    "subtitle": "将现实世界的活动转化为引人入胜的学习体验"
+  },
+  "teamSetup": {
+    "welcomeTitle": "欢迎使用 STEMM Lab",
+    "welcomeSubtitle": "设置您的团队以开始使用",
+    "teamNameLabel": "团队名称 *",
+    "teamNamePlaceholder": "输入您的团队名称",
+    "gradeLevelLabel": "年级 / 学段",
+    "gradeLevelPlaceholder": "例如：9年级，10年级",
+    "membersLabel": "添加团队成员 *",
+    "membersDescription": "至少添加一名团队成员",
+    "memberNamePlaceholder": "成员名字",
+    "addButton": "添加",
+    "removeButton": "移除",
+    "reviewButton": "查看",
+    "nextButton": "下一步",
+    "backButton": "返回",
+    "createTeamButton": "创建团队",
+    "teamInfoTitle": "团队信息",
+    "teamName": "团队名称",
+    "gradeLevel": "年级 / 学段",
+    "discriminator": "团队标识符",
+    "shareCode": "将此代码分享给其他团队成员以加入",
+    "teamMembersTitle": "团队成员",
+    "statisticsTitle": "统计",
+    "totalScore": "总分"
+  },
+  "home": {
+    "welcomeBack": "欢迎回来，",
+    "totalScore": "总分",
+    "completed": "已完成",
+    "members": "成员",
+    "quickStart": "快速开始",
+    "viewAllActivities": "📝 查看所有活动",
+    "viewLeaderboard": "📊 查看排行榜",
+    "recentSubmissions": "最近提交",
+    "score": "分数",
+    "attempt": "尝试",
+    "noSubmissionsYet": "暂无提交。开始一个活动以开始吧！",
+    "leaderboardPreview": "排行榜预览",
+    "topTeams": "按平均分排名的顶级团队",
+    "submitAnActivity": "提交活动以出现在排行榜上"
+  },
+  "activities": {
+    "comingSoonTitle": "🚧 活动即将推出",
+    "comingSoonDescription": "我们正在开发互动式 STEMM 活动。点击任意活动查看预览页面。",
+    "filterByCategory": "按类别筛选",
+    "previewActivity": "🚧 活动预览",
+    "noActivitiesFound": "该类别未找到任何活动",
+    "durationLabel": "时长",
+    "maxAttempts": "最多 {{count}} 次尝试"
+  },
+  "activityOverview": {
+    "duration": "时长",
+    "attemptsLeft": "剩余尝试次数",
+    "bestScore": "最佳分数",
+    "requiredMaterials": "所需材料",
+    "instructions": "说明",
+    "previousAttempts": "之前的尝试",
+    "previewActivity": "🚧 活动预览（即将推出）",
+    "back": "返回",
+    "activityNotFound": "未找到活动"
+  },
+  "activityPlaceholder": {
+    "title": "活动即将推出",
+    "subtitle": "STEMM Lab 活动正在开发中",
+    "description": "我们正在努力创建引人入胜的互动式 STEMM 活动，将现实世界的任务转化为游戏化的学习体验。\n\n敬请期待精彩的物理、化学、生物、工程、医学和计算机科学挑战！",
+    "backToDashboard": "🏠 返回仪表板",
+    "viewAllActivities": "📋 查看所有活动"
+  },
+  "settings": {
+    "generalSettings": "通用设置",
+    "gpsLabel": "GPS 跟踪",
+    "gpsDescription": "使用位置数据以更好地个性化实验室活动。",
+    "soundAlertsLabel": "声音提醒",
+    "soundAlertsDescription": "为计时器和结果启用音频反馈。",
+    "languageLabel": "语言",
+    "languageDescription": "选择您偏好的应用语言。",
+    "languageEnglish": "英语",
+    "languageBahasa": "印尼语",
+    "languageSpanish": "西班牙语",
+    "languageFrench": "法语",
+    "languageMandarin": "普通话",
+    "aboutTitle": "关于 STEMM Lab",
+    "whatIsTitle": "什么是 STEMM Lab？",
+    "whatIsDescription": "一个安全的学习环境，让团队通过指导性活动探索科学与工程。",
+    "dataManagementTitle": "数据管理",
+    "dangerZoneTitle": "危险区域",
+    "dangerZoneDescription": "重置团队数据将从此设备中删除进度和团队成员信息。",
+    "resetTeamDataButton": "重置团队数据",
+    "appInfoTitle": "应用信息",
+    "versionLabel": "版本",
+    "copyright": "© 2026 STEMM Lab"
+  },
+  "activityRunning": {
+    "timeRemaining": "剩余时间",
+    "instructionsReminder": "说明提醒",
+    "recordVideoTitle": "📹 录制视频",
+    "startRecording": "开始录制",
+    "videoRecorded": "✓ 视频已录制",
+    "videoReady": "视频已准备好上传",
+    "sensorReadings": "📊 传感器读数",
+    "temperature": "温度",
+    "humidity": "湿度",
+    "pressure": "压力",
+    "fillInResults": "📝 填写结果",
+    "enter": "输入",
+    "finishAttempt": "完成尝试",
+    "noActiveAttempt": "当前没有进行中的尝试",
+    "recordVideoButton": "开始录制"
+  },
+  "activityResults": {
+    "attemptComplete": "尝试完成！🎉",
+    "scoreOutOf": "/ 100",
+    "personalBest": "✓ 个人最佳！",
+    "improvedBy": "提升了 {{points}} 分！",
+    "comparisonTitle": "与之前尝试的比较",
+    "currentScore": "当前分数",
+    "previousBest": "之前最佳",
+    "averageScore": "平均分",
+    "attemptDetails": "尝试详情",
+    "attemptNumber": "尝试编号",
+    "duration": "时长",
+    "qualityRating": "质量评分",
+    "timeBonus": "时间奖励",
+    "scoreBreakdown": "分数明细",
+    "baseScore": "基础分",
+    "finalScore": "最终得分",
+    "writeReflectionButton": "✍️ 撰写反思",
+    "backToActivity": "← 返回活动",
+    "noPreviousBest": "无"
+  },
+  "reflectionFeedback": {
+    "title": "反思与反馈",
+    "subtitle": "分享您的体验并为活动评分",
+    "yourReflection": "您的反思",
+    "reflectionLabel": "您从本次活动中学到了什么？ *",
+    "reflectionPlaceholder": "分享您的想法、观察和见解...",
+    "rateThisActivity": "为此活动评分",
+    "ratingLabel": "您如何评价此活动？",
+    "selectRating": "选择评分",
+    "selectedRating": "{{rating}} / 5 星",
+    "reflectionQuestions": "反思问题",
+    "question1": {
+      "title": "1. 最具挑战性的部分是什么？",
+      "description": "识别挑战有助于您在未来的尝试中克服它们。"
+    },
+    "question2": {
+      "title": "2. 您会如何改进此活动？",
+      "description": "您的反馈有助于我们创造更好的学习体验。"
+    },
+    "question3": {
+      "title": "3. 您发现了哪些现实世界的联系？",
+      "description": "将您的学习与现实世界的应用联系起来。"
+    },
+    "tipsTitle": "更好反馈的提示",
+    "tip1": {
+      "label": "💡 具体说明",
+      "text": "提及您使用的具体技巧或观察结果"
+    },
+    "tip2": {
+      "label": "📊 包含数据",
+      "text": "引用您尝试中的测量数据和传感器读数"
+    },
+    "tip3": {
+      "label": "🔄 展示进步",
+      "text": "将本次尝试与之前的尝试进行比较"
+    },
+    "submitButton": "提交反馈",
+    "submitting": "提交中...",
+    "missingFields": "请填写所有必填字段",
+    "submissionSuccess": "✓ 提交成功！"
+  },
+  "leaderboard": {
+    "yourTeamRank": "您的团队排名",
+    "avgScore": "平均分",
+    "bestScore": "最佳分",
+    "attempts": "尝试次数",
+    "globalLeaderboard": "全球排行榜",
+    "noSubmissions": "暂无提交。开始一个活动以出现在排行榜上！",
+    "averageScoreLabel": "平均分"
+  },
+  "profile": {
+    "teamInformation": "团队信息",
+    "teamName": "团队名称",
+    "gradeLevel": "年级 / 学段",
+    "teamDiscriminator": "团队标识符",
+    "shareCode": "将此代码分享给其他团队成员以加入",
+    "teamMembers": "团队成员",
+    "memberNamePlaceholder": "成员名字",
+    "add": "添加",
+    "remove": "移除",
+    "edit": "编辑",
+    "save": "保存",
+    "cancel": "取消",
+    "statistics": "统计",
+    "totalScore": "总分",
+    "members": "成员"
+  }
+}

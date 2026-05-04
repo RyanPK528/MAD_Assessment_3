@@ -1,0 +1,303 @@
+{
+  "common": {
+    "back": "Retour",
+    "next": "Suivant",
+    "cancel": "Annuler",
+    "add": "Ajouter",
+    "edit": "Modifier",
+    "save": "Enregistrer",
+    "remove": "Supprimer",
+    "all": "Tous",
+    "noActivitiesFound": "Aucune activité trouvée pour cette catégorie",
+    "noSubmissionsYet": "Aucune soumission pour le moment. Commencez une activité pour vous lancer !",
+    "noActiveAttempt": "Aucune tentative active"
+  },
+  "navigation": {
+    "home": "Accueil",
+    "activities": "Activités",
+    "leaderboard": "Classement",
+    "profile": "Profil",
+    "settings": "Paramètres",
+    "dashboard": "Tableau de bord",
+    "teamProfile": "Profil de l’équipe"
+  },
+  "difficulty": {
+    "easy": "Facile",
+    "medium": "Moyen",
+    "hard": "Difficile"
+  },
+  "activityCategories": {
+    "engineering": "Ingénierie",
+    "health": "Santé",
+    "physics": "Physique",
+    "biology": "Biologie"
+  },
+  "activityData": {
+    "parachuteDrop": {
+      "name": "Chute de parachute",
+      "description": "Concevez et testez des parachutes pour comprendre la traînée, la résistance de l’air et la vitesse terminale.",
+      "materials": ["Sacs en plastique", "Ficelle", "Poids", "Caméra vidéo"],
+      "instructions": [
+        "Concevez un parachute en utilisant les matériaux fournis",
+        "Attachez des poids pour simuler une charge utile",
+        "Laissez tomber depuis une hauteur mesurée",
+        "Enregistrez la descente en vidéo",
+        "Mesurez le temps nécessaire pour atteindre le sol",
+        "Calculez et soumettez les résultats"
+      ]
+    },
+    "soundPollutionHunter": {
+      "name": "Chasseur de pollution sonore",
+      "description": "Mesurez et analysez les niveaux de bruit dans différents environnements.",
+      "materials": ["Smartphone avec application sonomètre", "Marqueurs de localisation", "Appareil d’enregistrement"],
+      "instructions": [
+        "Choisissez différents emplacements à mesurer",
+        "Utilisez l’application sonomètre pour mesurer les décibels",
+        "Enregistrez les coordonnées GPS de chaque emplacement",
+        "Comparez les niveaux de bruit",
+        "Documentez les résultats avec une vidéo",
+        "Soumettez l’analyse et les recommandations"
+      ]
+    },
+    "handFanChallenge": {
+      "name": "Défi éventail",
+      "description": "Créez un design d’éventail et testez son efficacité dans la circulation de l’air.",
+      "materials": ["Papier", "Bâton", "Ruban adhésif", "Chronomètre", "Caméra vidéo"],
+      "instructions": [
+        "Concevez un éventail en utilisant les matériaux fournis",
+        "Mettez en place un environnement de test avec des particules de poussière",
+        "Enregistrez l’éventail en action avec une vidéo",
+        "Mesurez l’efficacité de la circulation de l’air",
+        "Testez différents designs si le temps le permet",
+        "Soumettez les résultats et les spécifications du design"
+      ]
+    },
+    "earthquakeStructure": {
+      "name": "Structure antisismique",
+      "description": "Construisez et testez des structures résistantes aux tremblements de terre.",
+      "materials": ["Blocs", "Pailles", "Ruban adhésif", "Poids", "Plateforme vibrante"],
+      "instructions": [
+        "Concevez une structure résistante aux séismes",
+        "Construisez la structure avec les matériaux fournis",
+        "Placez la structure sur une plateforme simulant un tremblement de terre",
+        "Enregistrez le test en vidéo",
+        "Mesurez les dommages et la stabilité",
+        "Analysez et soumettez les résultats"
+      ]
+    },
+    "stretchLab": {
+      "name": "Laboratoire d’étirement",
+      "description": "Mesurez la flexibilité du corps et l’élasticité musculaire.",
+      "materials": ["Ruban à mesurer", "Règle métrique", "Caméra vidéo", "Tapis d’exercice"],
+      "instructions": [
+        "Effectuez des exercices d’étirement standard",
+        "Mesurez la flexibilité avec le test sit-and-reach",
+        "Enregistrez toutes les mesures en vidéo",
+        "Comparez les données avant et après",
+        "Documentez les groupes musculaires testés",
+        "Soumettez une analyse complète"
+      ]
+    }
+  },
+  "splash": {
+    "title": "STEMM Lab",
+    "subtitle": "Transformez des activités du monde réel en expériences d’apprentissage engageantes"
+  },
+  "teamSetup": {
+    "welcomeTitle": "Bienvenue dans STEMM Lab",
+    "welcomeSubtitle": "Configurez votre équipe pour commencer",
+    "teamNameLabel": "Nom de l’équipe *",
+    "teamNamePlaceholder": "Entrez le nom de votre équipe",
+    "gradeLevelLabel": "Classe / Niveau",
+    "gradeLevelPlaceholder": "ex. : Classe 9, Année 10",
+    "membersLabel": "Ajouter des membres à l’équipe *",
+    "membersDescription": "Ajoutez au moins un membre à l’équipe",
+    "memberNamePlaceholder": "Prénom du membre",
+    "addButton": "Ajouter",
+    "removeButton": "Supprimer",
+    "reviewButton": "Vérifier",
+    "nextButton": "Suivant",
+    "backButton": "Retour",
+    "createTeamButton": "Créer l’équipe",
+    "teamInfoTitle": "Informations sur l’équipe",
+    "teamName": "Nom de l’équipe",
+    "gradeLevel": "Classe / Niveau",
+    "discriminator": "Identifiant de l’équipe",
+    "shareCode": "Partagez ce code avec d’autres membres de l’équipe pour rejoindre",
+    "teamMembersTitle": "Membres de l’équipe",
+    "statisticsTitle": "Statistiques",
+    "totalScore": "Score total"
+  },
+  "home": {
+    "welcomeBack": "Bon retour,",
+    "totalScore": "Score total",
+    "completed": "Terminé",
+    "members": "Membres",
+    "quickStart": "Démarrage rapide",
+    "viewAllActivities": "📝 Voir toutes les activités",
+    "viewLeaderboard": "📊 Voir le classement",
+    "recentSubmissions": "Soumissions récentes",
+    "score": "Score",
+    "attempt": "Tentative",
+    "noSubmissionsYet": "Aucune soumission pour le moment. Commencez une activité pour vous lancer !",
+    "leaderboardPreview": "Aperçu du classement",
+    "topTeams": "Meilleures équipes par score moyen",
+    "submitAnActivity": "Soumettez une activité pour apparaître dans le classement"
+  },
+  "activities": {
+    "comingSoonTitle": "🚧 Activités à venir",
+    "comingSoonDescription": "Nous développons des activités STEMM interactives. Appuyez sur une activité pour voir la page d’aperçu.",
+    "filterByCategory": "Filtrer par catégorie",
+    "previewActivity": "🚧 Aperçu de l’activité",
+    "noActivitiesFound": "Aucune activité trouvée pour cette catégorie",
+    "durationLabel": "Durée",
+    "maxAttempts": "Max {{count}} tentatives"
+  },
+  "activityOverview": {
+    "duration": "Durée",
+    "attemptsLeft": "Tentatives restantes",
+    "bestScore": "Meilleur score",
+    "requiredMaterials": "Matériel requis",
+    "instructions": "Instructions",
+    "previousAttempts": "Tentatives précédentes",
+    "previewActivity": "🚧 Aperçu de l’activité (À venir)",
+    "back": "Retour",
+    "activityNotFound": "Activité introuvable"
+  },
+  "activityPlaceholder": {
+    "title": "Activités à venir",
+    "subtitle": "Les activités STEMM Lab sont en cours de développement",
+    "description": "Nous travaillons dur pour créer des activités STEMM interactives et engageantes qui transformeront des tâches physiques du monde réel en expériences d’apprentissage ludiques.\n\nRevenez bientôt pour des défis passionnants en physique, chimie, biologie, ingénierie, médecine et informatique !",
+    "backToDashboard": "🏠 Retour au tableau de bord",
+    "viewAllActivities": "📋 Voir toutes les activités"
+  },
+  "settings": {
+    "generalSettings": "Paramètres généraux",
+    "gpsLabel": "Suivi GPS",
+    "gpsDescription": "Utilisez les données de localisation pour mieux personnaliser les activités du laboratoire.",
+    "soundAlertsLabel": "Alertes sonores",
+    "soundAlertsDescription": "Activez le retour audio pour les minuteries et les résultats.",
+    "languageLabel": "Langue",
+    "languageDescription": "Choisissez votre langue préférée pour l’application.",
+    "languageEnglish": "Anglais",
+    "languageBahasa": "Indonésien",
+    "languageSpanish": "Espagnol",
+    "languageFrench": "Français",
+    "languageMandarin": "Mandarin",
+    "aboutTitle": "À propos de STEMM Lab",
+    "whatIsTitle": "Qu’est-ce que STEMM Lab ?",
+    "whatIsDescription": "Un espace d’apprentissage sûr pour les équipes afin d’explorer la science et l’ingénierie à travers des activités guidées.",
+    "dataManagementTitle": "Gestion des données",
+    "dangerZoneTitle": "Zone dangereuse",
+    "dangerZoneDescription": "La réinitialisation des données de l’équipe supprimera la progression et l’appartenance à l’équipe sur cet appareil.",
+    "resetTeamDataButton": "Réinitialiser les données de l’équipe",
+    "appInfoTitle": "Infos de l’application",
+    "versionLabel": "Version",
+    "copyright": "© 2026 STEMM Lab"
+  },
+  "activityRunning": {
+    "timeRemaining": "Temps restant",
+    "instructionsReminder": "Rappel des instructions",
+    "recordVideoTitle": "📹 Enregistrer une vidéo",
+    "startRecording": "Démarrer l’enregistrement",
+    "videoRecorded": "✓ Vidéo enregistrée",
+    "videoReady": "Vidéo prête à être téléversée",
+    "sensorReadings": "📊 Données des capteurs",
+    "temperature": "Température",
+    "humidity": "Humidité",
+    "pressure": "Pression",
+    "fillInResults": "📝 Saisir les résultats",
+    "enter": "Entrer",
+    "finishAttempt": "Terminer la tentative",
+    "noActiveAttempt": "Aucune tentative active",
+    "recordVideoButton": "Démarrer l’enregistrement"
+  },
+  "activityResults": {
+    "attemptComplete": "Tentative terminée ! 🎉",
+    "scoreOutOf": "/ 100",
+    "personalBest": "✓ Record personnel !",
+    "improvedBy": "Amélioré de {{points}} points !",
+    "comparisonTitle": "Comparaison avec les tentatives précédentes",
+    "currentScore": "Score actuel",
+    "previousBest": "Meilleur précédent",
+    "averageScore": "Score moyen",
+    "attemptDetails": "Détails de la tentative",
+    "attemptNumber": "Numéro de tentative",
+    "duration": "Durée",
+    "qualityRating": "Évaluation de la qualité",
+    "timeBonus": "Bonus de temps",
+    "scoreBreakdown": "Détail du score",
+    "baseScore": "Score de base",
+    "finalScore": "Score final",
+    "writeReflectionButton": "✍️ Écrire une réflexion",
+    "backToActivity": "← Retour à l’activité",
+    "noPreviousBest": "N/A"
+  },
+  "reflectionFeedback": {
+    "title": "Réflexion et retour",
+    "subtitle": "Partagez votre expérience et évaluez l’activité",
+    "yourReflection": "Votre réflexion",
+    "reflectionLabel": "Qu’avez-vous appris de cette activité ? *",
+    "reflectionPlaceholder": "Partagez vos pensées, observations et idées...",
+    "rateThisActivity": "Évaluer cette activité",
+    "ratingLabel": "Comment évalueriez-vous cette activité ?",
+    "selectRating": "Sélectionner une note",
+    "selectedRating": "{{rating}} sur 5 étoiles",
+    "reflectionQuestions": "Questions de réflexion",
+    "question1": {
+      "title": "1. Quelle a été la partie la plus difficile ?",
+      "description": "Identifier les défis vous aide à les surmonter lors des prochaines tentatives."
+    },
+    "question2": {
+      "title": "2. Comment amélioreriez-vous cette activité ?",
+      "description": "Vos retours nous aident à créer de meilleures expériences d’apprentissage."
+    },
+    "question3": {
+      "title": "3. Quel lien avec le monde réel avez-vous découvert ?",
+      "description": "Reliez votre apprentissage à des applications concrètes."
+    },
+    "tipsTitle": "Conseils pour de meilleurs retours",
+    "tip1": {
+      "label": "💡 Soyez précis",
+      "text": "Mentionnez des techniques ou observations spécifiques que vous avez faites"
+    },
+    "tip2": {
+      "label": "📊 Incluez des données",
+      "text": "Faites référence aux mesures et aux données des capteurs de votre tentative"
+    },
+    "tip3": {
+      "label": "🔄 Montrez votre progression",
+      "text": "Comparez cette tentative à vos tentatives précédentes"
+    },
+    "submitButton": "Soumettre le retour",
+    "submitting": "Envoi...",
+    "missingFields": "Veuillez remplir tous les champs obligatoires",
+    "submissionSuccess": "✓ Soumission réussie !"
+  },
+  "leaderboard": {
+    "yourTeamRank": "Classement de votre équipe",
+    "avgScore": "Score moy.",
+    "bestScore": "Meilleur score",
+    "attempts": "Tentatives",
+    "globalLeaderboard": "Classement global",
+    "noSubmissions": "Aucune soumission pour le moment. Commencez une activité pour apparaître dans le classement !",
+    "averageScoreLabel": "score moy."
+  },
+  "profile": {
+    "teamInformation": "Informations sur l’équipe",
+    "teamName": "Nom de l’équipe",
+    "gradeLevel": "Classe / Niveau",
+    "teamDiscriminator": "Identifiant de l’équipe",
+    "shareCode": "Partagez ce code avec d’autres membres de l’équipe pour rejoindre",
+    "teamMembers": "Membres de l’équipe",
+    "memberNamePlaceholder": "Prénom du membre",
+    "add": "Ajouter",
+    "remove": "Supprimer",
+    "edit": "Modifier",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "statistics": "Statistiques",
+    "totalScore": "Score total",
+    "members": "Membres"
+  }
+}
